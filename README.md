@@ -6,7 +6,7 @@
 
 [发布与下载](../../releases) · [AutoPlay](https://github.com/hehedi/AutoPlay) · [AutoCard](https://github.com/hehedi/AutoCard) · [关联软件](#related-apps) · [授权条款](LICENSE)
 
-免费使用 · 本机与远程资料库 · AutoPlay 播放联动 · 中文 / English
+免费使用 · 本机与远程资料库 · AutoPlay 播放联动 · 多语言
 
 AutoLibrary 是一款基于 AutoPlay 播放能力的媒体资产库，用于整理音乐、影片、图片和拍摄素材。通过专辑、艺术家、影片详情、照片墙与目录视图浏览内容，结合封面、元数据、搜索和播放列表，让分散在文件夹中的媒体更容易找到和使用。
 
