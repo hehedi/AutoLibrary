@@ -4,13 +4,13 @@
 
 **把音乐、影片与拍摄素材，整理成可浏览、可搜索、可播放的资料库。**
 
-[发布与下载](../../releases) · [AutoPlay](https://github.com/hehedi/AutoPlay) · [AutoCard](https://github.com/hehedi/AutoCard) · [关联软件](#related-apps) · [授权条款](https://github.com/hehedi/AutoPlay/blob/main/LICENSE)
+[下载Docker版](../../releases) · [下载软件](https://github.com/hehedi/AutoPlay/releases) · [AutoPlay](https://github.com/hehedi/AutoPlay) · [AutoCard](https://github.com/hehedi/AutoCard) · [关联软件](#related-apps) · [授权条款](https://github.com/hehedi/AutoPlay/blob/main/LICENSE)
 
-免费使用 · 本机与远程资料库 · AutoPlay 播放联动 · 多语言
+免费 · 本地媒体资料库 · AutoPlay 播放联动 · 多语言
 
 AutoLibrary 是一款基于 AutoPlay 播放能力的媒体资产库，用于整理音乐、影片、图片和拍摄素材。通过专辑、艺术家、影片详情、照片墙与目录视图浏览内容，结合封面、元数据、搜索和播放列表，让分散在文件夹中的媒体更容易找到和使用。
 
-既可在一台电脑上管理本机资料库，也可创建并连接本地服务端，在不同电脑上浏览同一资料库并播放其中的媒体。可从 AutoPlay 主页进入，也可通过独立入口启动资产库客户端。
+既可在一台电脑上管理本机资料库，也可创建并连接本地服务端，在局域网内的不同电脑上浏览同一资料库并播放其中的媒体。可从 AutoPlay 主页进入，也可通过独立入口启动资产库客户端。
 
 > **AutoLibrary 客户端需配合 AutoPlay 使用。** 安装客户端时会同时选择 AutoPlay 与资产库服务端；服务端也可单独安装。
 
@@ -199,7 +199,7 @@ AutoLibrary 可读取 AutoCard 导卡 PDF 中的索引，辅助补全目录信�
 
 ## 语言与许可
 
-内置中文与英文；将语言文件放入软件的 `language` 文件夹，即可扩展其他语言。
+内置多语言；将语言文件放入软件的 `language` 文件夹，即可扩展其他语言。
 
 本软件**免费使用，采用专有授权，不公开源代码**。使用与分发限制请参阅 [`LICENSE`](https://github.com/hehedi/AutoPlay/blob/main/LICENSE)。第三方组件的许可声明见软件“关于”页面及随附许可文件。
 
