@@ -4,7 +4,7 @@
 
 **把音乐、影片与拍摄素材，整理成可浏览、可搜索、可播放的资料库。**
 
-[下载Docker版](../../releases) · [下载软件](https://github.com/hehedi/AutoPlay/releases) · [AutoPlay](https://github.com/hehedi/AutoPlay) · [AutoCard](https://github.com/hehedi/AutoCard) · [关联软件](#related-apps) · [授权条款](https://github.com/hehedi/AutoPlay/blob/main/LICENSE)
+[Docker服务端](../../releases) · [下载软件](https://github.com/hehedi/AutoPlay/releases) · [AutoPlay](https://github.com/hehedi/AutoPlay) · [AutoCard](https://github.com/hehedi/AutoCard) · [关联软件](#related-apps) · [授权条款](https://github.com/hehedi/AutoPlay/blob/main/LICENSE)
 
 免费 · 本地媒体资料库 · AutoPlay 播放联动 · 多语言
 
