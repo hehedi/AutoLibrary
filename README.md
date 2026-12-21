@@ -1,6 +1,6 @@
 [简体中文](README.md) | [English](README_EN.md)
 
-# 资产库 AutoLibrary
+# 媒体资产库 AutoLibrary
 
 **把音乐、影片与拍摄素材，整理成可浏览、可搜索、可播放的资料库。**
 
