@@ -17,6 +17,8 @@ AutoLibrary 是一款基于 AutoPlay 播放能力的媒体资产库，用于整�
 <!-- 主界面截图：上传对应图片后，取消下一行注释。 -->
 <!-- ![AutoLibrary 主界面](docs/autolibrary-main.png) -->
 
+![AutoLibrary 主界面](image/autolibrary main.png)
+
 ## 核心功能
 
 | 功能 | 说明 |
